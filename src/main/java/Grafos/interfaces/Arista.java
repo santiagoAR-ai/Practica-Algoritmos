@@ -1,0 +1,8 @@
+package Grafos.interfaces;
+
+public interface Arista<T> {
+
+    public Vertice<T> verticeDestino();
+    public int peso();
+
+}
